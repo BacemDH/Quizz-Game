@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1671885806 source:c:\users\mega-pc\desktop\quiz game by mohamed khalil maddouri\main.c
+	<stdio.h>
+	<conio.h>
+	<ctype.h>
+	<stdlib.h>
+	<string.h>
+
